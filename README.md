@@ -5,15 +5,19 @@ Data analyst and Python developer based in Lima, Peru. I work in data and report
 ## Projects
 
 **[WhatsApp customer-service bot](https://github.com/christianwcabrerav/whatsapp-sales-bot-chatwoot)**
+
 Rule-based bot that answers purchase questions on WhatsApp and hands conversations off to human agents through Chatwoot. Python, Flask, SQLite, 52 pytest tests.
 
 **[DDoS detection with machine learning](https://github.com/christianwcabrerav/ddos-detection-cicids2017)**
+
 Logistic Regression, Random Forest and AdaBoost compared on 223,000 network flows from CICIDS2017. Random Forest reaches an F1-score of 0.9998. Python, scikit-learn, pandas.
 
 **[Hospital data cleaning and dashboard](https://github.com/christianwcabrerav/hospital-data-cleaning-databricks-powerbi)**
+
 A messy hospital database cleaned in SQL, with keys and data checks, and a Power BI dashboard. Databricks SQL, Power BI, DAX.
 
 **[Spring Boot app on Azure](https://github.com/christianwcabrerav/spring-boot-azure-mysql-crud)**
+
 CRUD web app deployed to Azure App Service with a managed MySQL database. Java, Spring Boot, Docker.
 
 ## Experience highlights
