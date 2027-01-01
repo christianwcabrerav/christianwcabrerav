@@ -34,4 +34,4 @@ CRUD web app deployed to Azure App Service with a managed MySQL database. Java, 
 
 ## Contact
 
-christianwcabrerav@gmail.com · Spanish (native), English (advanced)
+christianwcabrerav@gmail.com · [LinkedIn](https://www.linkedin.com/in/christian-cabrera-data) · Spanish (native), English (advanced)
